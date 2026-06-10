@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="HumanitarianAid" default="run" basedir=".">
+
+    <property name="src.dir"     value="src/main/java"/>
+    <property name="test.dir"    value="src/test/java"/>
+    <property name="build.dir"   value="build"/>
+    <property name="lib.dir"     value="lib"/>
+    <property name="dist.dir"    value="dist"/>
+    <property name="main.class"  value="humanitarian.app.App"/>
+
+    <path id="classpath">
+        <fileset dir="${lib.dir}" includes="*.jar"/>
+        <pathelement path="${build.dir}/classes"/>
+    </path>
+
+    <target name="init">
+        <mkdir dir="${build.dir}/classes"/>
+        <mkdir dir="${build.dir}/test-classes"/>
+        <mkdir dir="${dist.dir}"/>
+        <mkdir dir="${lib.dir}"/>
+    </target>
+
+    <target name="download-deps" depends="init">
+        <get src="https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/json-simple/json-simple-1.1.1.jar"
+             dest="${lib.dir}/json-simple-1.1.1.jar"
+             skipexisting="true"/>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src.dir}" destdir="${build.dir}/classes"
+               classpathref="classpath" includeantruntime="false"
+               encoding="UTF-8" debug="true">
+            <compilerarg value="-Xlint:all"/>
+        </javac>
+    </target>
+
+    <target name="compile-tests" depends="compile">
+        <javac srcdir="${test.dir}" destdir="${build.dir}/test-classes"
+               classpathref="classpath" includeantruntime="false"
+               encoding="UTF-8" debug="true">
+            <classpath>
+                <pathelement path="${build.dir}/classes"/>
+                <fileset dir="${lib.dir}" includes="*.jar"/>
+            </classpath>
+        </javac>
+    </target>
+
+    <target name="run" depends="compile">
+        <java classname="${main.class}" classpathref="classpath" fork="true">
+            <classpath>
+                <pathelement path="${build.dir}/classes"/>
+                <fileset dir="${lib.dir}" includes="*.jar"/>
+            </classpath>
+        </java>
+    </target>
+
+    <target name="jar" depends="compile">
+        <jar destfile="${dist.dir}/humanitarian-aid.jar" basedir="${build.dir}/classes">
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="javadoc">
+        <javadoc sourcepath="${src.dir}" destdir="${dist.dir}/javadoc"
+                 packagenames="humanitarian.*"
+                 classpathref="classpath"
+                 author="true" version="true" use="true"
+                 windowtitle="Humanitarian Aid Collection System API"/>
+    </target>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+
+</project>

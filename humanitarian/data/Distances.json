@@ -1,0 +1,23 @@
+[
+  { "from": "Base",                "to": "Matosinhos Centro",  "distance": 5000,  "duration": 600  },
+  { "from": "Matosinhos Centro",   "to": "Base",               "distance": 5000,  "duration": 600  },
+  { "from": "Base",                "to": "Porto Campanhã",     "distance": 8000,  "duration": 900  },
+  { "from": "Porto Campanhã",      "to": "Base",               "distance": 8000,  "duration": 900  },
+  { "from": "Base",                "to": "Vila Nova de Gaia",  "distance": 10000, "duration": 1200 },
+  { "from": "Vila Nova de Gaia",   "to": "Base",               "distance": 10000, "duration": 1200 },
+  { "from": "Base",                "to": "Maia Centro",        "distance": 12000, "duration": 1400 },
+  { "from": "Maia Centro",         "to": "Base",               "distance": 12000, "duration": 1400 },
+  { "from": "Base",                "to": "Gondomar",           "distance": 15000, "duration": 1800 },
+  { "from": "Gondomar",            "to": "Base",               "distance": 15000, "duration": 1800 },
+
+  { "from": "Matosinhos Centro",   "to": "Porto Campanhã",     "distance": 7000,  "duration": 800  },
+  { "from": "Porto Campanhã",      "to": "Matosinhos Centro",  "distance": 7000,  "duration": 800  },
+  { "from": "Porto Campanhã",      "to": "Vila Nova de Gaia",  "distance": 4000,  "duration": 500  },
+  { "from": "Vila Nova de Gaia",   "to": "Porto Campanhã",     "distance": 4000,  "duration": 500  },
+  { "from": "Matosinhos Centro",   "to": "Maia Centro",        "distance": 9000,  "duration": 1000 },
+  { "from": "Maia Centro",         "to": "Matosinhos Centro",  "distance": 9000,  "duration": 1000 },
+  { "from": "Porto Campanhã",      "to": "Gondomar",           "distance": 6000,  "duration": 700  },
+  { "from": "Gondomar",            "to": "Porto Campanhã",     "distance": 6000,  "duration": 700  },
+  { "from": "Vila Nova de Gaia",   "to": "Gondomar",           "distance": 8000,  "duration": 900  },
+  { "from": "Gondomar",            "to": "Vila Nova de Gaia",  "distance": 8000,  "duration": 900  }
+]

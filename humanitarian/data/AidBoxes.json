@@ -1,0 +1,54 @@
+[
+  {
+    "id": "AB001",
+    "name": "Matosinhos Centro",
+    "latitude": 41.1837,
+    "longitude": -8.6967,
+    "containers": [
+      { "type": "PERISHABLE_FOOD",     "maxCapacity": 200 },
+      { "type": "NON_PERISHABLE_FOOD", "maxCapacity": 400 },
+      { "type": "CLOTHING",            "maxCapacity": 300 }
+    ]
+  },
+  {
+    "id": "AB002",
+    "name": "Porto Campanhã",
+    "latitude": 41.1497,
+    "longitude": -8.5849,
+    "containers": [
+      { "type": "PERISHABLE_FOOD", "maxCapacity": 150 },
+      { "type": "MEDICINE",        "maxCapacity": 100 }
+    ]
+  },
+  {
+    "id": "AB003",
+    "name": "Vila Nova de Gaia",
+    "latitude": 41.1239,
+    "longitude": -8.6120,
+    "containers": [
+      { "type": "NON_PERISHABLE_FOOD", "maxCapacity": 500 },
+      { "type": "CLOTHING",            "maxCapacity": 350 }
+    ]
+  },
+  {
+    "id": "AB004",
+    "name": "Maia Centro",
+    "latitude": 41.2308,
+    "longitude": -8.6200,
+    "containers": [
+      { "type": "PERISHABLE_FOOD", "maxCapacity": 180 },
+      { "type": "MEDICINE",        "maxCapacity": 120 },
+      { "type": "CLOTHING",        "maxCapacity": 250 }
+    ]
+  },
+  {
+    "id": "AB005",
+    "name": "Gondomar",
+    "latitude": 41.1434,
+    "longitude": -8.5319,
+    "containers": [
+      { "type": "NON_PERISHABLE_FOOD", "maxCapacity": 450 },
+      { "type": "MEDICINE",            "maxCapacity": 200 }
+    ]
+  }
+]
